@@ -1,0 +1,80 @@
+{
+  "@@locale": "en",
+  "appTitle": "Therapist",
+  "@appTitle": {
+    "description": "The title of the application"
+  },
+  "login": "Login",
+  "register": "Register",
+  "logout": "Logout",
+  "email": "Email",
+  "password": "Password",
+  "confirmPassword": "Confirm Password",
+  "forgotPassword": "Forgot Password?",
+  "noAccount": "Don't have an account?",
+  "hasAccount": "Already have an account?",
+  "signIn": "Sign In",
+  "signUp": "Sign Up",
+  "createAccount": "Create Account",
+  "welcomeBack": "Welcome Back",
+  "dashboard": "Dashboard",
+  "therapists": "Therapists",
+  "chat": "Chat",
+  "profile": "Profile",
+  "settings": "Settings",
+  "name": "Name",
+  "firstName": "First Name",
+  "lastName": "Last Name",
+  "phone": "Phone",
+  "birthDate": "Birth Date",
+  "save": "Save",
+  "cancel": "Cancel",
+  "edit": "Edit",
+  "delete": "Delete",
+  "retry": "Retry",
+  "loading": "Loading...",
+  "error": "Error",
+  "success": "Success",
+  "noInternet": "No internet connection",
+  "messageLimitReached": "Message limit reached",
+  "subscribeNow": "Subscribe Now",
+  "maybeLater": "Maybe Later",
+  "sendMessage": "Send Message",
+  "typeMessage": "Type your message...",
+  "newChat": "New Chat",
+  "chatHistory": "Chat History",
+  "switchTherapist": "Switch Therapist",
+  "subscription": "Subscription",
+  "premium": "Premium",
+  "free": "Free",
+  "messagesRemaining": "{count} messages remaining",
+  "@messagesRemaining": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "daysRemaining": "{count} days remaining",
+  "@daysRemaining": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "theme": "Theme",
+  "language": "Language",
+  "lightMode": "Light",
+  "darkMode": "Dark",
+  "systemDefault": "System Default",
+  "about": "About",
+  "termsOfService": "Terms of Service",
+  "privacyPolicy": "Privacy Policy",
+  "goodMorning": "Good Morning",
+  "goodAfternoon": "Good Afternoon",
+  "goodEvening": "Good Evening",
+  "howAreYou": "How are you feeling today?",
+  "startConversation": "Start a Conversation",
+  "shareYourMind": "Share what's on your mind. Your therapist is here to listen."
+}
